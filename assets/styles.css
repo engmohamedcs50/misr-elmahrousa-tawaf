@@ -240,8 +240,8 @@ svg{display:block}
 .proc-art{position:relative; aspect-ratio:1/1; min-height:340px; isolation:isolate}
 .proc-glow{position:absolute; inset:6% 4% 2%; border-radius:50%; background:radial-gradient(circle at 50% 60%, rgba(200,162,83,.22), rgba(200,162,83,0) 68%); z-index:0}
 .proc-layer{position:absolute; will-change:transform}
-.proc-kaaba{width:74%; inset-inline-start:6%; bottom:0; z-index:2; filter:drop-shadow(0 30px 44px rgba(21,18,13,.28))}
-.proc-clock{width:26%; inset-inline-start:0; top:8%; z-index:3; filter:drop-shadow(0 18px 30px rgba(21,18,13,.22))}
+.proc-kaaba{width:74%; inset-inline-start:6%; bottom:0; z-index:2; filter:drop-shadow(0 18px 26px rgba(21,18,13,.18))}
+.proc-clock{width:26%; inset-inline-start:0; top:8%; z-index:3; filter:drop-shadow(0 12px 18px rgba(21,18,13,.16))}
 .proc-nabawi{width:36%; inset-inline-end:2%; top:2%; z-index:1; border-radius:16px; border:5px solid #fff; box-shadow:0 22px 40px -26px rgba(21,18,13,.55); object-fit:cover}
 
 /* ============ cta band ============ */
@@ -308,7 +308,7 @@ svg{display:block}
 @media (max-width:620px){
   body{font-size:16px}
   .hero{min-height:auto}
-  .hero-inner{padding-top:clamp(96px,26vw,130px); padding-bottom:44px}
+  .hero-inner{padding-top:clamp(132px,34vw,168px); padding-bottom:44px}
   .hero-cards{margin-top:-26px; margin-bottom:-46px}
   .svc-main{grid-template-columns:1fr}
   .svc-card{aspect-ratio:4/4.2}
