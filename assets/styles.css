@@ -432,12 +432,10 @@ section[id],footer[id]{scroll-margin-top:96px}
 /* ============ brand intro ============ */
 .intro{position:fixed; inset:0; z-index:400; background:var(--ink); display:flex; align-items:center; justify-content:center; transition:opacity .4s ease}
 .intro.is-out{opacity:0; pointer-events:none}
-.intro-lockup{width:min(58vw,340px); display:flex; flex-direction:column; align-items:center}
-#introSvg{width:100%; height:auto; display:block; overflow:visible}
-.intro-line{width:100%; overflow:hidden; position:relative; opacity:0; transform:translateY(18px)}
-.intro-line img{width:100%; display:block; max-width:none}
-.intro-ar{aspect-ratio:1166/96; margin-top:-7.9%}
-.intro-ar img{transform:translateY(-73.71%)}
-.intro-en{aspect-ratio:1166/69; margin-top:0.6%; transform:translateY(14px)}
-.intro-en img{transform:translateY(-85.91%)}
-@media (max-width:700px){ .intro-lockup{width:min(74vw,300px)} }
+.intro-lockup{position:relative; width:min(62vw,420px); aspect-ratio:540/346.5}
+#introSvg{position:absolute; inset:0; width:100%; height:100%; display:block; overflow:visible}
+.intro-line{position:absolute; left:11.111%; width:88.889%; opacity:0; transform:translateY(16px)}
+.intro-line img{width:100%; height:auto; display:block}
+.intro-ar{top:76.19%}
+.intro-en{top:90.19%}
+@media (max-width:700px){ .intro-lockup{width:min(78vw,340px)} }
