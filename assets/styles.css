@@ -442,3 +442,80 @@ html.intro-on .brand .brand-mark,html.intro-on .brand .brand-text{opacity:0}
 .intro-ar{top:76.19%; aspect-ratio:996/91; background:url(img/wordmark-ar.png?v=13) 0 0/100% 100% no-repeat}
 .intro-en{top:90.19%; aspect-ratio:996/67; background:url(img/wordmark-en.png?v=13) 0 0/100% 100% no-repeat}
 @media (max-width:700px){ .intro-lockup{width:min(78vw,340px)} }
+
+/* ===== v20: Aref Ruqaa type system ===== */
+:root{
+  --font-display:'Aref Ruqaa','Noto Naskh Arabic',serif;
+  --font-body:'Aref Ruqaa','Noto Naskh Arabic',serif;
+  --font-text:'Lateef','Aref Ruqaa',serif;
+}
+body{font-family:var(--font-body); font-size:19px; line-height:2.05}
+h1,h2,h3,h4{line-height:1.55; letter-spacing:0}
+h1,h2,h3,h4,.section-title,.hero-title,.brand-text strong,.nav,.btn{font-family:var(--font-display); font-weight:700}
+.pkg-price,.pkg-price small,.pkg-price em,.br-phones a,.br-note,.rev-score strong,.rev-score span,.footer-bottom p,.credits,.gal-cap,.lb-cap,#year,[dir="ltr"],.br-legal,.demo-note{font-family:var(--font-text)}
+body{font-size:19px; line-height:2.05}
+.hero-title{font-size:clamp(2.4rem,6.2vw,5.2rem); line-height:1.45; font-weight:700}
+.section-title{font-size:clamp(2rem,4vw,3.5rem); line-height:1.5}
+.hero-sub{font-size:clamp(17px,1.7vw,21px); line-height:2.1; max-width:700px}
+.feat-list h3,.br-body h3,.svc-label h3,.svc-mini-body h3,.pkg-body h3{font-size:1.05em; line-height:1.6}
+.rev-quote{line-height:2.15}
+.footer-bottom p{font-size:14px; line-height:1.9}
+.credits a{color:var(--gold-2)}
+
+.talbeeh{letter-spacing:0; font-size:clamp(17px,1.7vw,21px)}
+.eyebrow{letter-spacing:.02em; font-size:13px}
+.hero-title{letter-spacing:0}
+.nav{font-weight:400; font-size:16px}
+.btn{font-weight:700}
+
+/* header icon cluster */
+.head-icons{display:flex; align-items:center; gap:6px; margin-inline-start:4px}
+.head-icons a{width:34px; height:34px; display:grid; place-items:center; border-radius:50%; color:var(--muted); border:1px solid var(--line-soft); transition:color .3s, border-color .3s, background .3s, transform .3s}
+.head-icons a:hover{color:var(--gold-deep); border-color:var(--line); background:rgba(200,162,83,.09); transform:translateY(-1px)}
+.head-icons svg{width:16px; height:16px}
+@media (max-width:1080px){.head-icons{display:none}}
+
+/* hero social row */
+.hero-social{display:flex; align-items:center; justify-content:center; gap:10px; margin-top:24px}
+.hero-social a{width:42px; height:42px; display:grid; place-items:center; border-radius:50%; border:1px solid rgba(247,243,234,.3); color:rgba(247,243,234,.88); transition:background .35s, color .35s, border-color .35s, transform .35s}
+.hero-social a:hover{background:var(--gold); color:var(--ink); border-color:var(--gold); transform:translateY(-2px)}
+.hero-social svg{width:19px; height:19px}
+
+/* branch cards with city photo */
+.br-card{padding:0; overflow:hidden; display:flex; flex-direction:column}
+.br-media{position:relative; aspect-ratio:16/10; overflow:hidden; background:var(--ink-3)}
+.br-media img{width:100%; height:100%; object-fit:cover; transition:transform .9s var(--ease)}
+.br-card:hover .br-media img{transform:scale(1.04)}
+.br-media::after{content:""; position:absolute; inset:0; background:linear-gradient(to top, rgba(12,11,9,.6), rgba(12,11,9,0) 58%)}
+.br-media .br-badge{position:absolute; top:12px; inset-inline-start:12px; z-index:2; margin:0}
+.br-body{padding:18px 20px 16px; display:flex; flex-direction:column; flex:1}
+.br-body h3{margin-bottom:8px}
+.br-body .br-map{margin-top:auto}
+.br-grid .br-card{background:rgba(255,255,255,.02)}
+
+/* reviews photo framing */
+.reviews-media img{object-position:50% 42%}
+@media (max-width:860px){.reviews-media img{object-position:50% 62%}}
+
+/* v20: small-text sizes for the calligraphic face */
+.feat-list p{font-size:16px; line-height:1.95}
+.svc-label p{font-size:15px; line-height:1.85}
+.svc-mini-body p{font-size:14.5px; line-height:1.85}
+.pkg-meta li{font-size:15px}
+.br-addr{font-size:15.5px; line-height:1.9; min-height:4.2em}
+.br-intro{font-size:16.5px}
+.rev-person em{font-size:13px}
+.pkg-demo{font-size:12px; letter-spacing:0}
+.gal-cap{font-size:14px}
+.br-note{font-size:13px}
+.footer-col li{font-size:15px; line-height:2.1}
+.pkg-price{font-size:19px}
+.pkg-price em,.pkg-price small{font-size:12px}
+.rev-quote{font-size:clamp(16px,1.6vw,19px)}
+.svc-label h3{font-size:22px}
+.pkg-body h3{font-size:20px}
+.proc-body h3{font-size:19px}
+
+/* v20: anchor landing offset under the fixed header */
+section[id],#branches,#reviews,#features,#packages,#services,#gallery,#process,#contact{scroll-margin-top:96px}
+@media (max-width:860px){section[id]{scroll-margin-top:84px}}
