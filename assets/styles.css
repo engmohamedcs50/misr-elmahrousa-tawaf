@@ -410,3 +410,6 @@ svg{display:block}
   .lightbox{gap:2px; padding:8px}
   .brand-mark{height:34px}
 }
+.footer-brand div{display:none}
+.footer-brand img{width:min(260px,64vw)}
+.br-note{font-size:11.5px; color:rgba(247,243,234,.45); font-style:normal; margin-inline-end:2px}
