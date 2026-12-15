@@ -151,3 +151,61 @@
   function finish() {}
   ScrollTrigger.refresh();
 })();
+
+/* ---------- gallery + lightbox ---------- */
+(function () {
+  var grid = document.getElementById('galGrid');
+  if (!grid) return;
+  var chips = [].slice.call(document.querySelectorAll('.gal-chip'));
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      chips.forEach(function (x) { x.classList.remove('is-on'); });
+      c.classList.add('is-on');
+      var f = c.getAttribute('data-filter');
+      [].slice.call(grid.children).forEach(function (it) {
+        it.classList.toggle('is-hidden', !(f === 'all' || it.getAttribute('data-cat') === f));
+      });
+      if (window.ScrollTrigger) ScrollTrigger.refresh();
+    });
+  });
+
+  var lb = document.getElementById('lightbox');
+  var img = document.getElementById('lbImg');
+  var cap = document.getElementById('lbCap');
+  var cnt = document.getElementById('lbCount');
+  var list = [], idx = 0;
+
+  function visible() {
+    return [].slice.call(grid.children).filter(function (el) { return !el.classList.contains('is-hidden'); });
+  }
+  function show(i) {
+    list = visible();
+    if (!list.length) return;
+    idx = (i + list.length) % list.length;
+    var el = list[idx];
+    img.src = el.getAttribute('data-full');
+    img.alt = el.getAttribute('data-cap') || '';
+    cap.textContent = el.getAttribute('data-cap') || '';
+    cnt.textContent = (idx + 1) + ' / ' + list.length;
+  }
+  function open(el) {
+    list = visible(); idx = list.indexOf(el);
+    lb.hidden = false; document.body.style.overflow = 'hidden'; show(idx);
+  }
+  function close() { lb.hidden = true; document.body.style.overflow = ''; }
+
+  grid.addEventListener('click', function (e) {
+    var it = e.target.closest('.gal-item');
+    if (it) open(it);
+  });
+  document.getElementById('lbClose').addEventListener('click', close);
+  document.getElementById('lbPrev').addEventListener('click', function (e) { e.stopPropagation(); show(idx - 1); });
+  document.getElementById('lbNext').addEventListener('click', function (e) { e.stopPropagation(); show(idx + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(idx + 1);
+    else if (e.key === 'ArrowRight') show(idx - 1);
+  });
+})();

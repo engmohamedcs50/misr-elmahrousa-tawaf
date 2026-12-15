@@ -31,7 +31,7 @@
         </a>
         <span class="topbar-item">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
-          ٢ شارع المتحف، طنطا
+          ٣ شارع المتحف، طنطا
         </span>
         <span class="topbar-item">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.6V6h-2v7.4l5.2 3.1 1-1.7z" fill="currentColor"/></svg>
@@ -55,12 +55,7 @@
   <div class="header-main">
     <div class="wrap header-inner">
       <a class="brand" href="#home" aria-label="مصر المحروسة للسياحة">
-        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
-          <path d="M8 54 L32 12 L56 54" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
-          <path d="M21 54 C27 34 37 26 53 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
-          <path d="M25 54 C31 39 41 32 53 29" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
-          <path d="M29 54 C34 44 43 38 53 35" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
-        </svg>
+        <img class="brand-mark" src="assets/img/logo-mark.png" alt="" width="836" height="604">
         <span class="brand-text">
           <strong>مصر المحروسة</strong>
           <em>Misr El Mahroussa Travel</em>
@@ -71,8 +66,9 @@
         <a href="#home">الرئيسية</a>
         <a href="#packages">الباقات</a>
         <a href="#services">الخدمات</a>
-        <a href="#features">المميزات</a>
-        <a href="#reviews">آراء العملاء</a>
+        <a href="#gallery">المعرض</a>
+        <a href="#branches">الفروع</a>
+        <a href="#reviews">الآراء</a>
         <a href="#contact">تواصل معنا</a>
       </nav>
 
@@ -423,7 +419,93 @@
     </div>
   </section>
 
-  <section class="section process" id="process">
+    <section class="section gallery" id="gallery">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow"><i></i> المكتبة</p>
+          <h2 class="section-title">صور من رحلات المحروسة</h2>
+        </div>
+        <div class="gal-filters" aria-label="تصفية الصور">
+          <button class="gal-chip is-on" data-filter="all">الكل</button>
+          <button class="gal-chip" data-filter="umrah">عمرة</button>
+          <button class="gal-chip" data-filter="hajj">حج</button>
+          <button class="gal-chip" data-filter="madinah">المدينة</button>
+          <button class="gal-chip" data-filter="trips">رحلات</button>
+        </div>
+      </div>
+
+      <div class="gal-grid" id="galGrid">
+        <button class="gal-item tall" data-cat="umrah" data-full="assets/img/poster-desktop.jpg" data-cap="الطواف حول الكعبة">
+          <img src="assets/img/poster-desktop.jpg" alt="الطواف حول الكعبة" loading="lazy" width="800" height="600">
+          <span class="gal-cap">الطواف حول الكعبة</span>
+        </button>
+        <button class="gal-item " data-cat="umrah" data-full="assets/img/svc-umrah.jpg" data-cap="معتمر بثوب الإحرام">
+          <img src="assets/img/svc-umrah.jpg" alt="معتمر بثوب الإحرام" loading="lazy" width="800" height="600">
+          <span class="gal-cap">معتمر بثوب الإحرام</span>
+        </button>
+        <button class="gal-item wide" data-cat="umrah" data-full="assets/img/gal-1.jpg" data-cap="زحام الطواف وقت الفجر">
+          <img src="assets/img/gal-1.jpg" alt="زحام الطواف وقت الفجر" loading="lazy" width="800" height="600">
+          <span class="gal-cap">زحام الطواف وقت الفجر</span>
+        </button>
+        <button class="gal-item " data-cat="umrah" data-full="assets/img/gal-2.jpg" data-cap="المصلون في الحرم">
+          <img src="assets/img/gal-2.jpg" alt="المصلون في الحرم" loading="lazy" width="800" height="600">
+          <span class="gal-cap">المصلون في الحرم</span>
+        </button>
+        <button class="gal-item tall" data-cat="hajj" data-full="assets/img/svc-hajj.jpg" data-cap="الكعبة المشرفة">
+          <img src="assets/img/svc-hajj.jpg" alt="الكعبة المشرفة" loading="lazy" width="800" height="600">
+          <span class="gal-cap">الكعبة المشرفة</span>
+        </button>
+        <button class="gal-item " data-cat="hajj" data-full="assets/img/pkg-hajj.jpg" data-cap="مخيمات الحج">
+          <img src="assets/img/pkg-hajj.jpg" alt="مخيمات الحج" loading="lazy" width="800" height="600">
+          <span class="gal-cap">مخيمات الحج</span>
+        </button>
+        <button class="gal-item " data-cat="hajj" data-full="assets/img/gal-3.jpg" data-cap="الحرم ليلًا">
+          <img src="assets/img/gal-3.jpg" alt="الحرم ليلًا" loading="lazy" width="800" height="600">
+          <span class="gal-cap">الحرم ليلًا</span>
+        </button>
+        <button class="gal-item tall" data-cat="madinah" data-full="assets/img/proc-nabawi.jpg" data-cap="المسجد النبوي">
+          <img src="assets/img/proc-nabawi.jpg" alt="المسجد النبوي" loading="lazy" width="800" height="600">
+          <span class="gal-cap">المسجد النبوي</span>
+        </button>
+        <button class="gal-item " data-cat="madinah" data-full="assets/img/svc-madinah.jpg" data-cap="المدينة المنورة">
+          <img src="assets/img/svc-madinah.jpg" alt="المدينة المنورة" loading="lazy" width="800" height="600">
+          <span class="gal-cap">المدينة المنورة</span>
+        </button>
+        <button class="gal-item " data-cat="madinah" data-full="assets/img/pkg-madinah.jpg" data-cap="روضة المدينة">
+          <img src="assets/img/pkg-madinah.jpg" alt="روضة المدينة" loading="lazy" width="800" height="600">
+          <span class="gal-cap">روضة المدينة</span>
+        </button>
+        <button class="gal-item " data-cat="madinah" data-full="assets/img/feat-clock.jpg" data-cap="ساعة مكة">
+          <img src="assets/img/feat-clock.jpg" alt="ساعة مكة" loading="lazy" width="800" height="600">
+          <span class="gal-cap">ساعة مكة</span>
+        </button>
+        <button class="gal-item " data-cat="trips" data-full="assets/img/svc-bus.jpg" data-cap="باصاتنا في الرحلة">
+          <img src="assets/img/svc-bus.jpg" alt="باصاتنا في الرحلة" loading="lazy" width="800" height="600">
+          <span class="gal-cap">باصاتنا في الرحلة</span>
+        </button>
+        <button class="gal-item wide" data-cat="trips" data-full="assets/img/svc-flights.jpg" data-cap="تذاكر الطيران">
+          <img src="assets/img/svc-flights.jpg" alt="تذاكر الطيران" loading="lazy" width="800" height="600">
+          <span class="gal-cap">تذاكر الطيران</span>
+        </button>
+        <button class="gal-item " data-cat="trips" data-full="assets/img/svc-domestic.jpg" data-cap="سياحة داخلية">
+          <img src="assets/img/svc-domestic.jpg" alt="سياحة داخلية" loading="lazy" width="800" height="600">
+          <span class="gal-cap">سياحة داخلية</span>
+        </button>
+        <button class="gal-item " data-cat="trips" data-full="assets/img/svc-abroad.jpg" data-cap="رحلات خارجية">
+          <img src="assets/img/svc-abroad.jpg" alt="رحلات خارجية" loading="lazy" width="800" height="600">
+          <span class="gal-cap">رحلات خارجية</span>
+        </button>
+      </div>
+
+      <div class="gal-foot" data-reveal>
+        <p>المكتبة الكاملة عندنا على فيسبوك: صور وفيديوهات كل رحلة، وفلوجات المعتمرين.</p>
+        <a class="btn btn-outline gal-fb" href="https://www.facebook.com/MisrElmahrousatravel/" target="_blank" rel="noopener">شوف المكتبة على فيسبوك</a>
+      </div>
+    </div>
+  </section>
+
+<section class="section process" id="process">
     <div class="wrap">
       <div class="section-head" data-reveal>
         <div>
@@ -458,7 +540,73 @@
     </div>
   </section>
 
-  <section class="cta-band">
+    <section class="branches" id="branches">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow eyebrow-light"><i></i> الفروع</p>
+          <h2 class="section-title">٧ فروع في خدمتك</h2>
+        </div>
+        <p class="br-intro">من طنطا لكل الدلتا. اختار أقرب فرع ليك، أو كلّم الخط الموحد <a href="tel:+20403314220" dir="ltr">040 331 4220</a>.</p>
+      </div>
+
+      <div class="br-grid">
+        <article class="br-card is-main">
+          <span class="br-badge">المقر الرئيسي</span>
+          <h3>طنطا — شارع المتحف</h3>
+          <p class="br-addr">محل ١، الدور الأرضي، عقار ٣ — ٣ شارع المتحف، قسم ثاني طنطا</p>
+          <ul class="br-phones"><li><a href="tel:+20403314220" dir="ltr">040 331 4220</a></li><li><a href="tel:+20403304665" dir="ltr">040 330 4665</a></li><li><a href="tel:+20403314226" dir="ltr">040 331 4226</a></li><li><a href="tel:+201006085400" dir="ltr">0100 608 5400</a></li></ul>
+          <a class="br-map" href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%83%D8%A9%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%88%D8%B3%D8%A9%20%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9%20%D8%B7%D9%86%D8%B7%D8%A7%20%E2%80%94%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81%20%D9%85%D8%AD%D9%84%20%D9%A1%D8%8C%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B1%D8%B6%D9%8A%D8%8C%20%D8%B9%D9%82%D8%A7%D8%B1%20%D9%A3%20%E2%80%94%20%D9%A3%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81%D8%8C%20%D9%82%D8%B3%D9%85%20%D8%AB%D8%A7%D9%86%D9%8A%20%D8%B7%D9%86%D8%B7%D8%A7" target="_blank" rel="noopener">افتح الخريطة<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-1.4 1.4L17.2 11H4v2h13.2l-4.6 4.6L14 19l7-7z" fill="currentColor"/></svg></a>
+        </article>
+        <article class="br-card">
+          
+          <h3>طنطا — أبو بكر الصديق</h3>
+          <p class="br-addr">محل ٢، الدور الأرضي، عقار ٢ — ش أبو بكر الصديق، أمام مكتب تسهيل، قسم أول طنطا</p>
+          <ul class="br-phones"><li><a href="tel:+20403314220" dir="ltr">040 331 4220</a></li></ul>
+          <a class="br-map" href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%83%D8%A9%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%88%D8%B3%D8%A9%20%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9%20%D8%B7%D9%86%D8%B7%D8%A7%20%E2%80%94%20%D8%A3%D8%A8%D9%88%20%D8%A8%D9%83%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82%20%D9%85%D8%AD%D9%84%20%D9%A2%D8%8C%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B1%D8%B6%D9%8A%D8%8C%20%D8%B9%D9%82%D8%A7%D8%B1%20%D9%A2%20%E2%80%94%20%D8%B4%20%D8%A3%D8%A8%D9%88%20%D8%A8%D9%83%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82%D8%8C%20%D8%A3%D9%85%D8%A7%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%AA%D8%B3%D9%87%D9%8A%D9%84%D8%8C%20%D9%82%D8%B3%D9%85%20%D8%A3%D9%88%D9%84%20%D8%B7%D9%86%D8%B7%D8%A7" target="_blank" rel="noopener">افتح الخريطة<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-1.4 1.4L17.2 11H4v2h13.2l-4.6 4.6L14 19l7-7z" fill="currentColor"/></svg></a>
+        </article>
+        <article class="br-card">
+          
+          <h3>المحلة الكبرى</h3>
+          <p class="br-addr">محل ١، الدور الأرضي، برج الأندلس — ش طلعت حرب (الدلتا سابقًا)، قسم أول المحلة</p>
+          <ul class="br-phones"><li><a href="tel:+20403314220" dir="ltr">040 331 4220</a></li></ul>
+          <a class="br-map" href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%83%D8%A9%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%88%D8%B3%D8%A9%20%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89%20%D9%85%D8%AD%D9%84%20%D9%A1%D8%8C%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B1%D8%B6%D9%8A%D8%8C%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3%20%E2%80%94%20%D8%B4%20%D8%B7%D9%84%D8%B9%D8%AA%20%D8%AD%D8%B1%D8%A8%20%28%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7%20%D8%B3%D8%A7%D8%A8%D9%82%D9%8B%D8%A7%29%D8%8C%20%D9%82%D8%B3%D9%85%20%D8%A3%D9%88%D9%84%20%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9" target="_blank" rel="noopener">افتح الخريطة<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-1.4 1.4L17.2 11H4v2h13.2l-4.6 4.6L14 19l7-7z" fill="currentColor"/></svg></a>
+        </article>
+        <article class="br-card">
+          
+          <h3>كفر الزيات</h3>
+          <p class="br-addr">شقة ١، الدور الأول علوي، عقار ٣٨ — ش الجيش، مركز كفر الزيات</p>
+          <ul class="br-phones"><li><a href="tel:+20403314220" dir="ltr">040 331 4220</a></li></ul>
+          <a class="br-map" href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%83%D8%A9%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%88%D8%B3%D8%A9%20%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9%20%D9%83%D9%81%D8%B1%20%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%AA%20%D8%B4%D9%82%D8%A9%20%D9%A1%D8%8C%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%D8%B9%D9%84%D9%88%D9%8A%D8%8C%20%D8%B9%D9%82%D8%A7%D8%B1%20%D9%A3%D9%A8%20%E2%80%94%20%D8%B4%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B4%D8%8C%20%D9%85%D8%B1%D9%83%D8%B2%20%D9%83%D9%81%D8%B1%20%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%AA" target="_blank" rel="noopener">افتح الخريطة<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-1.4 1.4L17.2 11H4v2h13.2l-4.6 4.6L14 19l7-7z" fill="currentColor"/></svg></a>
+        </article>
+        <article class="br-card">
+          
+          <h3>كفر الشيخ</h3>
+          <p class="br-addr">محل ٢، الدور الأرضي، عقار ١ — ش أبو بكر الصديق، بندر كفر الشيخ</p>
+          <ul class="br-phones"><li><a href="tel:+20403314220" dir="ltr">040 331 4220</a></li></ul>
+          <a class="br-map" href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%83%D8%A9%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%88%D8%B3%D8%A9%20%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9%20%D9%83%D9%81%D8%B1%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%84%20%D9%A2%D8%8C%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B1%D8%B6%D9%8A%D8%8C%20%D8%B9%D9%82%D8%A7%D8%B1%20%D9%A1%20%E2%80%94%20%D8%B4%20%D8%A3%D8%A8%D9%88%20%D8%A8%D9%83%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82%D8%8C%20%D8%A8%D9%86%D8%AF%D8%B1%20%D9%83%D9%81%D8%B1%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE" target="_blank" rel="noopener">افتح الخريطة<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-1.4 1.4L17.2 11H4v2h13.2l-4.6 4.6L14 19l7-7z" fill="currentColor"/></svg></a>
+        </article>
+        <article class="br-card">
+          
+          <h3>كوم حمادة — البحيرة</h3>
+          <p class="br-addr">الدور الأرضي، عمارة برج الخولي — ش التحرير، بجوار مرور كوم حمادة</p>
+          <ul class="br-phones"><li><a href="tel:+20403314220" dir="ltr">040 331 4220</a></li></ul>
+          <a class="br-map" href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%83%D8%A9%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%88%D8%B3%D8%A9%20%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9%20%D9%83%D9%88%D9%85%20%D8%AD%D9%85%D8%A7%D8%AF%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B1%D8%B6%D9%8A%D8%8C%20%D8%B9%D9%85%D8%A7%D8%B1%D8%A9%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D8%AE%D9%88%D9%84%D9%8A%20%E2%80%94%20%D8%B4%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%D8%8C%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%85%D8%B1%D9%88%D8%B1%20%D9%83%D9%88%D9%85%20%D8%AD%D9%85%D8%A7%D8%AF%D8%A9" target="_blank" rel="noopener">افتح الخريطة<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-1.4 1.4L17.2 11H4v2h13.2l-4.6 4.6L14 19l7-7z" fill="currentColor"/></svg></a>
+        </article>
+        <article class="br-card">
+          
+          <h3>دمياط</h3>
+          <p class="br-addr">محل ١، الدور الأرضي — ش النقراشي، قسم أول دمياط</p>
+          <ul class="br-phones"><li><a href="tel:+20403314220" dir="ltr">040 331 4220</a></li></ul>
+          <a class="br-map" href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%83%D8%A9%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%88%D8%B3%D8%A9%20%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9%20%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%20%D9%85%D8%AD%D9%84%20%D9%A1%D8%8C%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B1%D8%B6%D9%8A%20%E2%80%94%20%D8%B4%20%D8%A7%D9%84%D9%86%D9%82%D8%B1%D8%A7%D8%B4%D9%8A%D8%8C%20%D9%82%D8%B3%D9%85%20%D8%A3%D9%88%D9%84%20%D8%AF%D9%85%D9%8A%D8%A7%D8%B7" target="_blank" rel="noopener">افتح الخريطة<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-1.4 1.4L17.2 11H4v2h13.2l-4.6 4.6L14 19l7-7z" fill="currentColor"/></svg></a>
+        </article>
+      </div>
+
+      <p class="br-legal" data-reveal>شركة مصر المحروسة للسياحة · ترخيص وزارة السياحة رقم ١١٠٦ · فئة أ · تأسست ١٩٩٠ · رئيس مجلس الإدارة محمد البكري محمد عسكر</p>
+    </div>
+  </section>
+
+<section class="cta-band">
     <div class="wrap cta-inner" data-reveal>
       <div>
         <h2>جاهز تحجز رحلتك؟</h2>
@@ -475,7 +623,7 @@
 <footer class="footer" id="contact">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <img src="assets/img/brand.jpg" alt="شعار شركة مصر المحروسة للسياحة" width="520" height="520" loading="lazy">
+      <img src="assets/img/logo-full.png" alt="شعار شركة مصر المحروسة للسياحة" width="1166" height="795" loading="lazy">
       <div>
         <strong>مصر المحروسة للسياحة</strong>
         <em>Misr El Mahroussa Travel</em>
@@ -485,8 +633,9 @@
     <div class="footer-col">
       <h3>معلومات المحروسة</h3>
       <ul>
-        <li>٢ شارع المتحف، طنطا، الغربية</li>
+        <li>٣ شارع المتحف، طنطا، الغربية</li>
         <li>يوميًا من ١٠:٠٠ ص لـ ١٠:٣٠ م</li>
+        <li>ترخيص وزارة السياحة ١١٠٦ — فئة أ</li>
         <li><a href="tel:+201557332338" dir="ltr">+20 15 5733 2338</a></li>
         <li><a href="mailto:misr_elmahroussa@yahoo.com">misr_elmahroussa@yahoo.com</a></li>
       </ul>
@@ -498,6 +647,8 @@
         <li><a href="#packages">الباقات</a></li>
         <li><a href="#services">الخدمات</a></li>
         <li><a href="#features">المميزات</a></li>
+        <li><a href="#gallery">المعرض</a></li>
+        <li><a href="#branches">الفروع</a></li>
         <li><a href="#reviews">آراء العملاء</a></li>
       </ul>
     </div>
@@ -517,6 +668,18 @@
     <p>© <span id="year">2026</span> مصر المحروسة للسياحة</p>
   </div>
 </footer>
+
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="عرض الصور" hidden>
+  <button class="lb-close" id="lbClose" aria-label="إغلاق">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="السابق">›</button>
+  <div class="lb-stage">
+    <img id="lbImg" alt="">
+    <p class="lb-cap" id="lbCap"></p>
+    <span class="lb-count" id="lbCount"></span>
+  </div>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="التالي">‹</button>
+</div>
 
 <a class="wa-float" href="https://wa.me/201557332338" data-wa="أهلاً، عايز أستفسر عن رحلة" target="_blank" rel="noopener" aria-label="تواصل على واتساب">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.1-1.1l-.4-.2-2.5.7.7-2.4-.2-.4A8 8 0 0 1 12 4zm-3.3 4c-.2 0-.5.1-.7.4-.3.3-.8.9-.8 2s.7 2.3.8 2.5c.1.2 1.4 2.4 3.6 3.2 1.8.7 2.2.6 2.6.5.5 0 1.4-.5 1.6-1.1.2-.5.2-1 .1-1.1l-.6-.3c-.3-.2-1.3-.6-1.5-.7-.2-.1-.4-.1-.5.1l-.6.8c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.2-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.3.1-.4l.4-.5c.1-.2.1-.3 0-.5l-.6-1.4c-.2-.4-.4-.4-.6-.4z" fill="currentColor"/></svg>
