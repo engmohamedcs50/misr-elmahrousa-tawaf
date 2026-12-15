@@ -209,3 +209,58 @@
     else if (e.key === 'ArrowRight') show(idx - 1);
   });
 })();
+
+/* ---------- 3s brand intro ---------- */
+(function () {
+  var ov = document.getElementById('intro');
+  if (!ov) return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var seen = false;
+  try { seen = sessionStorage.getItem('mh_intro') === '1'; } catch (e) {}
+  var force = /(?:[?&])intro=1/.test(location.search);
+  var hold = /(?:[?&])intro=hold/.test(location.search);
+  if (reduce || (seen && !force)) { if (ov.parentNode) ov.remove(); return; }
+
+  var done = false;
+  function mark() { try { sessionStorage.setItem('mh_intro', '1'); } catch (e) {} }
+  function remove() { if (ov.parentNode) ov.remove(); }
+  function skip() {
+    if (done) return;
+    done = true;
+    if (window.gsap) gsap.killTweensOf(ov);
+    ov.classList.add('is-out');
+    setTimeout(remove, 420);
+    mark();
+  }
+  var hard = setTimeout(function () { if (!window.__introRunning) skip(); }, 4200);
+
+  function start() {
+    if (!window.gsap) { skip(); return; }
+    window.__introRunning = true;
+    var ids = ['imTriTail', 'imTriPath', 'imDiagPath', 'imArcPath1', 'imArcPath2', 'imArcPath3'];
+    ids.forEach(function (id) {
+      var p = document.getElementById(id);
+      if (!p) return;
+      var L = p.getTotalLength();
+      p.style.strokeDasharray = L + ' ' + L;
+      p.style.strokeDashoffset = L;
+    });
+    var tl = gsap.timeline({ defaults: { ease: 'power2.inOut' }, onComplete: mark });
+    tl.to('#imTriTail', { duration: 0.22, strokeDashoffset: 0 }, 0.30)
+      .to('#imTriPath', { duration: 0.85, strokeDashoffset: 0 }, 0.34)
+      .to('#imDiagPath', { duration: 0.35, strokeDashoffset: 0 }, 0.98)
+      .to(['#imArcPath1', '#imArcPath2', '#imArcPath3'], { duration: 0.55, strokeDashoffset: 0, stagger: 0.13 }, 1.00)
+      .to('.intro-ar', { opacity: 1, y: 0, duration: 0.55, ease: 'power2.out' }, 1.80)
+      .to('.intro-en', { opacity: 1, y: 0, duration: 0.50, ease: 'power2.out' }, 2.00)
+      .to(ov, { opacity: 0, duration: 0.45, ease: 'power1.inOut', onComplete: function () { done = true; remove(); } }, 3.00);
+    window.__intro = tl;
+    if (hold) { tl.pause(0); clearTimeout(hard); return; }
+
+    ov.addEventListener('click', skip);
+    window.addEventListener('wheel', skip, { passive: true });
+    window.addEventListener('touchstart', skip, { passive: true });
+    window.addEventListener('keydown', skip);
+    clearTimeout(hard);
+  }
+  start();
+})();

@@ -428,3 +428,16 @@ section[id],footer[id]{scroll-margin-top:96px}
   .lb-next{inset-inline-end:10px}
   .lb-close{top:12px; inset-inline-end:12px; background:rgba(0,0,0,.5)}
 }
+
+/* ============ brand intro ============ */
+.intro{position:fixed; inset:0; z-index:400; background:var(--ink); display:flex; align-items:center; justify-content:center; transition:opacity .4s ease}
+.intro.is-out{opacity:0; pointer-events:none}
+.intro-lockup{width:min(58vw,340px); display:flex; flex-direction:column; align-items:center}
+#introSvg{width:100%; height:auto; display:block; overflow:visible}
+.intro-line{width:100%; overflow:hidden; position:relative; opacity:0; transform:translateY(18px)}
+.intro-line img{width:100%; display:block; max-width:none}
+.intro-ar{aspect-ratio:1166/96; margin-top:-7.9%}
+.intro-ar img{transform:translateY(-73.71%)}
+.intro-en{aspect-ratio:1166/69; margin-top:0.6%; transform:translateY(14px)}
+.intro-en img{transform:translateY(-85.91%)}
+@media (max-width:700px){ .intro-lockup{width:min(74vw,300px)} }
