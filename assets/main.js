@@ -223,7 +223,7 @@
 
   var done = false;
   function mark() { try { sessionStorage.setItem('mh_intro', '1'); } catch (e) {} }
-  function remove() { if (ov.parentNode) ov.remove(); }
+  function remove() { if (ov.parentNode) ov.remove(); document.documentElement.classList.remove('intro-on'); }
   function skip() {
     if (done) return;
     done = true;
@@ -252,7 +252,7 @@
       .to(['#imArcPath1', '#imArcPath2', '#imArcPath3'], { duration: 0.55, strokeDashoffset: 0, stagger: 0.13 }, 1.00)
       .to('.intro-ar', { opacity: 1, y: 0, duration: 0.55, ease: 'power2.out' }, 1.80)
       .to('.intro-en', { opacity: 1, y: 0, duration: 0.50, ease: 'power2.out' }, 2.00)
-      .to(ov, { opacity: 0, duration: 0.45, ease: 'power1.inOut', onComplete: function () { done = true; remove(); } }, 3.00);
+      .to(ov, { opacity: 0, duration: 0.45, ease: 'power1.inOut', onComplete: function () { done = true; remove(); } }, 2.85);
     window.__intro = tl;
     if (hold) { tl.pause(0); clearTimeout(hard); return; }
 
