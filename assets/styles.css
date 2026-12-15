@@ -413,3 +413,8 @@ svg{display:block}
 .footer-brand div{display:none}
 .footer-brand img{width:min(260px,64vw)}
 .br-note{font-size:11.5px; color:rgba(247,243,234,.45); font-style:normal; margin-inline-end:2px}
+section[id],footer[id]{scroll-margin-top:96px}
+@media (max-width:700px){
+  .gal-item.tall,.gal-item.wide{grid-row:span 1; grid-column:span 1}
+  .gal-chip{font-size:12px; padding:7px 14px}
+}
