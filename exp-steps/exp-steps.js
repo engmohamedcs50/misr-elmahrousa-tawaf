@@ -93,10 +93,10 @@
     var flight = smooth([
       C,
       { x: C.x - 4, y: C.y + below },
-      { x: box.left + box.w * 0.90, y: box.top + box.h * 0.96 },
-      { x: box.left + box.w * 0.52, y: box.top + box.h * 0.80 },
-      { x: box.left + box.w * 0.22, y: box.top + box.h * 0.74 },
-      { x: box.left + box.w * 0.07, y: box.top + box.h * 0.56 }
+      { x: box.left + box.w * 0.88, y: box.top + box.h * 0.92 },
+      { x: box.left + box.w * 0.56, y: box.top + box.h * 0.80 },
+      { x: box.left + box.w * 0.30, y: box.top + box.h * 0.56 },
+      { x: box.left + box.w * 0.22, y: box.top + box.h * 0.50 }
     ]);
 
     var s1 = reveal(defs, segA, W, H, { width: 2, dash: '2 9', opacity: 1 });
@@ -111,14 +111,18 @@
 
     section.classList.add('proc-ready');
 
-    var st = reduce ? null : { trigger: section, start: 'top 74%', end: 'bottom 95%', scrub: 0.7 };
+    var st = reduce ? null : { trigger: section, start: 'top 74%', end: 'bottom 100%', scrub: 0.7 };
     tl = gsap.timeline(st ? { scrollTrigger: st } : { paused: true });
 
     function light(i, at) {
+      var row = nums[i].closest ? nums[i].closest('li') : null;
+      var head = row ? row.querySelector('h3') : null;
       tl.to(nums[i], {
         backgroundColor: '#a8854e', color: '#ffffff', borderColor: '#a8854e',
         boxShadow: '0 0 0 7px rgba(200,162,83,.15)', duration: 0.3, ease: 'power2.out'
       }, at);
+      if (row) tl.to(row, { backgroundColor: 'rgba(200,162,83,.10)', duration: 0.4, ease: 'power2.out' }, at);
+      if (head) tl.to(head, { color: '#8B6A2E', duration: 0.4, ease: 'power2.out' }, at);
       tl.fromTo(nums[i], { scale: 0.88 }, { scale: 1.09, duration: 0.24, yoyo: true, repeat: 1, ease: 'power2.inOut', transformOrigin: '50% 50%' }, at);
     }
 
