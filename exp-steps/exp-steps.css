@@ -8,9 +8,9 @@
 .proc-steps .proc-num{
   width:46px; height:46px; min-width:46px; padding:0; border-radius:50%;
   display:inline-grid; place-items:center;
-  border:1px solid rgba(168,133,78,.55);
-  background:var(--cream);
-  color:var(--gold-deep);
+  border:1px solid rgba(139,106,46,.20);
+  background:#e8e1d1;
+  color:rgba(58,50,38,.42);
   font-size:14px; font-weight:700; letter-spacing:.02em;
   transition:none; will-change:transform;
 }

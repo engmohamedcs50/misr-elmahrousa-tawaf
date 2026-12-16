@@ -89,13 +89,13 @@
 
     var ar = art.getBoundingClientRect();
     var box = { left: ar.left - lr.left, top: ar.top - lr.top, w: ar.width, h: ar.height };
-    var below = Math.max(46, lr.height * 0.09);
+    var below = Math.max(54, lr.height * 0.12);
     var flight = smooth([
       C,
-      { x: C.x - 4, y: C.y + below },
-      { x: box.left + box.w * 0.88, y: box.top + box.h * 0.92 },
-      { x: box.left + box.w * 0.56, y: box.top + box.h * 0.80 },
-      { x: box.left + box.w * 0.30, y: box.top + box.h * 0.56 },
+      { x: C.x - 6, y: C.y - Math.min(58, below * 0.62) },
+      { x: box.left + box.w * 0.92, y: box.top + box.h * 0.70 },
+      { x: box.left + box.w * 0.58, y: box.top + box.h * 0.58 },
+      { x: box.left + box.w * 0.32, y: box.top + box.h * 0.51 },
       { x: box.left + box.w * 0.22, y: box.top + box.h * 0.50 }
     ]);
 
@@ -119,7 +119,7 @@
       var head = row ? row.querySelector('h3') : null;
       tl.to(nums[i], {
         backgroundColor: '#a8854e', color: '#ffffff', borderColor: '#a8854e',
-        boxShadow: '0 0 0 7px rgba(200,162,83,.15)', duration: 0.3, ease: 'power2.out'
+        duration: 0.3, ease: 'power2.out'
       }, at);
       if (row) tl.to(row, { backgroundColor: 'rgba(200,162,83,.10)', duration: 0.4, ease: 'power2.out' }, at);
       if (head) tl.to(head, { color: '#8B6A2E', duration: 0.4, ease: 'power2.out' }, at);
