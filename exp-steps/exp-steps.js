@@ -123,7 +123,7 @@
       }, at);
       if (row) tl.to(row, { backgroundColor: 'rgba(200,162,83,.10)', duration: 0.4, ease: 'power2.out' }, at);
       if (head) tl.to(head, { color: '#8B6A2E', duration: 0.4, ease: 'power2.out' }, at);
-      tl.fromTo(nums[i], { scale: 0.88 }, { scale: 1.09, duration: 0.24, yoyo: true, repeat: 1, ease: 'power2.inOut', transformOrigin: '50% 50%' }, at);
+      tl.fromTo(nums[i], { scale: 0.9 }, { scale: 1, duration: 0.36, ease: 'back.out(2)', transformOrigin: '50% 50%', clearProps: 'transform' }, at);
     }
 
     tl.set(plane, { opacity: 1 }, 2.14);
