@@ -69,12 +69,12 @@
 .hero-social a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
 a.text-link{min-height:44px;display:inline-flex;align-items:center}
 .gal-fb{min-height:44px}
-.gal-chip{min-height:44px}
+.gal-chip{min-height:44px;min-width:44px}
 .br-map{min-height:44px}
 .wa-float{min-width:56px;min-height:56px;display:inline-flex;align-items:center;justify-content:center}
 /* small inline links: keep the visual size, widen the tap area */
-.footer-col li a,.credits a,.br-intro a,footer a[href^="tel:"],footer a[href^="mailto:"]{position:relative;display:inline-block}
-.footer-col li a::after,.credits a::after,.br-intro a::after,footer a[href^="tel:"]::after,footer a[href^="mailto:"]::after,.footer-col li a::after{content:"";position:absolute;inset:-12px -4px}
+.footer-col li a,.br-phones li a,.credits a,.br-intro a,footer a[href^="tel:"],footer a[href^="mailto:"]{position:relative;display:inline-block}
+.footer-col li a::after,.br-phones li a::after,.credits a::after,.br-intro a::after,footer a[href^="tel:"]::after,footer a[href^="mailto:"]::after{content:"";position:absolute;inset:-12px -4px}
 /* review dots are 3px bars: give them a real hit area */
 .rev-dots button{position:relative}
 .rev-dots button::after{content:"";position:absolute;inset:-21px -6px}
