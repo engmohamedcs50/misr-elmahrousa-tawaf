@@ -45,9 +45,8 @@
 
 /* plane */
 .proc-plane{
-  position:absolute; left:0; top:0; width:34px; height:34px;
-  z-index:5; opacity:0; pointer-events:none;
-  filter:drop-shadow(0 6px 10px rgba(21,18,13,.28));
+  position:absolute; left:0; top:0; width:40px; height:40px;
+  z-index:5; opacity:0; pointer-events:none; will-change:transform;
 }
 .proc-plane svg{display:block; width:100%; height:100%; fill:var(--gold-deep)}
 
@@ -55,7 +54,7 @@
   .proc-art{order:2; max-width:440px; margin-inline:auto; margin-top:34px; min-height:300px}
   .proc-steps .proc-num{width:40px; height:40px; min-width:40px; font-size:13px}
   .proc-steps::before{top:38px; bottom:44px; inset-inline-end:19px}
-  .proc-plane{width:26px; height:26px}
+  .proc-plane{width:30px; height:30px}
   .proc-art{aspect-ratio:3/4}
   .pf-nabawi{width:46%}
   .pf-clock{width:34%}

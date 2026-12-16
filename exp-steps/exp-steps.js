@@ -95,8 +95,8 @@
       { x: C.x - 6, y: C.y - Math.min(58, below * 0.62) },
       { x: box.left + box.w * 0.92, y: box.top + box.h * 0.70 },
       { x: box.left + box.w * 0.58, y: box.top + box.h * 0.58 },
-      { x: box.left + box.w * 0.32, y: box.top + box.h * 0.51 },
-      { x: box.left + box.w * 0.22, y: box.top + box.h * 0.50 }
+      { x: box.left + box.w * 0.33, y: box.top + box.h * 0.555 },
+      { x: box.left + box.w * 0.235, y: box.top + box.h * 0.475 }
     ]);
 
     var s1 = reveal(defs, segA, W, H, { width: 2, dash: '2 9', opacity: 1 });
@@ -106,7 +106,7 @@
     plane = document.createElement('div');
     plane.className = 'proc-plane';
     plane.setAttribute('aria-hidden', 'true');
-    plane.innerHTML = '<svg viewBox="0 0 24 24"><path d="M2.4 20.6l19.2-8.6L2.4 3.4l0 6.7 13.7 1.9-13.7 1.9z"/></svg>';
+    plane.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>';
     layout.appendChild(plane);
 
     section.classList.add('proc-ready');
@@ -135,7 +135,7 @@
     tl.to(tr.mask, { strokeDashoffset: 0, duration: 2.2, ease: 'none' }, 2.15);
     tl.to(plane, {
       duration: 2.2, ease: 'none',
-      motionPath: { path: tr.path, align: tr.path, alignOrigin: [0.5, 0.5], autoRotate: 0 }
+      motionPath: { path: tr.path, align: tr.path, alignOrigin: [0.5, 0.5], autoRotate: 90 }
     }, 2.15);
 
     var order = [frames[2], frames[1], frames[0]]; // kaaba, clock, nabawi as the plane passes
