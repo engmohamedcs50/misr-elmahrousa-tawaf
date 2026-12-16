@@ -1,0 +1,59 @@
+/* ===== experiment: 3-step scroll story ===== */
+#process{position:relative}
+.proc-layout{position:relative}
+.proc-steps{position:relative; z-index:2}
+.proc-svg{position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:1; overflow:visible}
+
+/* number circles */
+.proc-steps .proc-num{
+  width:46px; height:46px; min-width:46px; padding:0; border-radius:50%;
+  display:inline-grid; place-items:center;
+  border:1px solid rgba(168,133,78,.55);
+  background:var(--cream);
+  color:var(--gold-deep);
+  font-size:14px; font-weight:700; letter-spacing:.02em;
+  transition:none; will-change:transform;
+}
+.proc-steps li{align-items:flex-start}
+
+/* no-JS fallback connector */
+.proc-steps::before{
+  content:''; position:absolute; top:44px; bottom:52px;
+  inset-inline-end:22px; width:0;
+  border-inline-end:2px dashed rgba(168,133,78,.45);
+  z-index:-1;
+}
+.proc-ready .proc-steps::before{display:none}
+
+/* unified image frames */
+.proc-art{z-index:2}
+.proc-frame{
+  position:absolute; margin:0; overflow:hidden;
+  background:linear-gradient(165deg,#fffdf7 0%,#f7f0df 100%);
+  border:1px solid rgba(168,133,78,.42);
+  border-radius:18px;
+  box-shadow:0 26px 50px -30px rgba(21,18,13,.55), 0 2px 8px rgba(21,18,13,.05);
+  z-index:2; will-change:transform;
+}
+.proc-frame img{display:block; width:100%; height:100%; object-fit:cover}
+.pf-nabawi{left:0; top:3%; width:38%; aspect-ratio:4/5}
+.pf-clock{right:0; top:0; width:29%; aspect-ratio:3/4}
+.pf-kaaba{left:15%; bottom:0; width:65%; aspect-ratio:4/3}
+
+/* plane */
+.proc-plane{
+  position:absolute; left:0; top:0; width:34px; height:34px;
+  z-index:5; opacity:0; pointer-events:none;
+  filter:drop-shadow(0 6px 10px rgba(21,18,13,.28));
+}
+.proc-plane svg{display:block; width:100%; height:100%; fill:var(--gold-deep)}
+
+@media (max-width:900px){
+  .proc-art{order:2; max-width:440px; margin-inline:auto; margin-top:34px; min-height:300px}
+  .proc-steps .proc-num{width:40px; height:40px; min-width:40px; font-size:13px}
+  .proc-steps::before{top:38px; bottom:44px; inset-inline-end:19px}
+  .proc-plane{width:26px; height:26px}
+  .pf-nabawi{width:44%}
+  .pf-clock{width:33%}
+  .pf-kaaba{width:74%; left:10%}
+}
