@@ -73,7 +73,7 @@ a.text-link{min-height:44px;display:inline-flex;align-items:center}
 .br-map{min-height:44px}
 .wa-float{min-width:56px;min-height:56px;display:inline-flex;align-items:center;justify-content:center}
 /* small inline links: keep the visual size, widen the tap area */
-.footer-col li a{padding-inline:6px;margin-inline:-6px}
+.footer-col li a{padding-inline:9px;margin-inline:-9px}
 .footer-col li a,.br-phones li a,.credits a,.br-intro a,footer a[href^="tel:"],footer a[href^="mailto:"]{position:relative;display:inline-block}
 .footer-col li a::after,.br-phones li a::after,.credits a::after,.br-intro a::after,footer a[href^="tel:"]::after,footer a[href^="mailto:"]::after{content:"";position:absolute;inset:-12px -4px}
 /* review dots are 3px bars: give them a real hit area */
