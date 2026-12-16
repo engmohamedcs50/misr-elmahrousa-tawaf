@@ -81,3 +81,9 @@ a.text-link{min-height:44px;display:inline-flex;align-items:center}
 .rev-dots button{position:relative}
 .rev-dots button::after{content:"";position:absolute;inset:-21px -9px}
 .lb-close,.lb-nav{min-width:44px;min-height:44px}
+
+/* mobile: breathing room above the picture frames so the airplane can come to
+   rest inside the composition, clear of the floating WhatsApp button */
+@media (max-width:760px){
+  .proc-art{margin-top:58px}
+}

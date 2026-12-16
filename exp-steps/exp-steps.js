@@ -90,14 +90,28 @@
     var ar = art.getBoundingClientRect();
     var box = { left: ar.left - lr.left, top: ar.top - lr.top, w: ar.width, h: ar.height };
     var below = Math.max(54, lr.height * 0.12);
-    var flight = smooth([
-      C,
-      { x: C.x - 6, y: C.y - Math.min(58, below * 0.62) },
-      { x: box.left + box.w * 0.92, y: box.top + box.h * 0.70 },
-      { x: box.left + box.w * 0.58, y: box.top + box.h * 0.58 },
-      { x: box.left + box.w * 0.33, y: box.top + box.h * 0.555 },
-      { x: box.left + box.w * 0.235, y: box.top + box.h * 0.475 }
-    ]);
+    var narrow = lr.width < 700;
+    /* narrow screens: come to rest in the gap above the pictures, centred,
+       clear of the fixed WhatsApp bubble. wide screens keep the old landing. */
+    var rest = narrow
+      ? { x: box.left + box.w * 0.5, y: box.top - 28 }
+      : { x: box.left + box.w * 0.235, y: box.top + box.h * 0.475 };
+    var flight = narrow
+      ? smooth([
+          C,
+          { x: C.x - 6, y: C.y - Math.min(58, below * 0.62) },
+          { x: rest.x + box.w * 0.30, y: rest.y - 26 },
+          { x: rest.x + box.w * 0.12, y: rest.y - 8 },
+          rest
+        ])
+      : smooth([
+          C,
+          { x: C.x - 6, y: C.y - Math.min(58, below * 0.62) },
+          { x: box.left + box.w * 0.92, y: box.top + box.h * 0.70 },
+          { x: box.left + box.w * 0.58, y: box.top + box.h * 0.58 },
+          { x: box.left + box.w * 0.33, y: box.top + box.h * 0.555 },
+          rest
+        ]);
 
     var s1 = reveal(defs, segA, W, H, { width: 2, dash: '2 9', opacity: 1 });
     var s2 = reveal(defs, segB, W, H, { width: 2, dash: '2 9', opacity: 1 });
