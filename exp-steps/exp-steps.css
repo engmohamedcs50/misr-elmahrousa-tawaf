@@ -60,3 +60,22 @@
   .pf-clock{width:34%}
   .pf-kaaba{width:70%; left:6%}
 }
+
+/* ---- QA pass: touch targets >= 44x44, no layout change ---- */
+.brand{min-height:44px;display:inline-flex;align-items:center}
+.nav a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.head-icons a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.header-cta{min-height:44px}
+.hero-social a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+a.text-link{min-height:44px;display:inline-flex;align-items:center}
+.gal-fb{min-height:44px}
+.gal-chip{min-height:44px}
+.br-map{min-height:44px}
+.wa-float{min-width:56px;min-height:56px;display:inline-flex;align-items:center;justify-content:center}
+/* small inline links: keep the visual size, widen the tap area */
+.footer-col li a,.credits a,.br-intro a,footer a[href^="tel:"],footer a[href^="mailto:"]{position:relative}
+.footer-col li a::after,.credits a::after,.br-intro a::after,footer a[href^="tel:"]::after,footer a[href^="mailto:"]::after{content:"";position:absolute;inset:-11px -4px}
+/* review dots are 3px bars: give them a real hit area */
+.rev-dots button{position:relative}
+.rev-dots button::after{content:"";position:absolute;inset:-21px -6px}
+.lb-close,.lb-nav{min-width:44px;min-height:44px}
